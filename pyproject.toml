@@ -43,7 +43,7 @@ local-train = [
   "model-forge[finetuning,abliteration,external] @ git+https://github.com/keithtyser/model-forge.git@324a5b487d578c1da837719bae3d1399eeb9f55b",
 ]
 mcp = ["mcp>=1.1"]
-dev = ["pytest>=8.3", "pytest-asyncio>=0.24", "ruff==0.17.3", "mypy==2.4.1", "pip-audit>=2.10", "build>=1.2"]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.24", "ruff==0.17.6", "mypy==2.4.1", "pip-audit>=2.10", "build>=1.2"]
 
 [project.scripts]
 forgewright = "forgewright.cli:app"
