@@ -24,7 +24,7 @@
     "test": "node lib/render.test.js && node lib/theme.test.js && node lib/ui.test.js && node lib/sanitize.test.js"
   },
   "dependencies": {
-    "figlet": "^1.7.0",
+    "figlet": "^1.13.2",
     "marked": "12.0.2",
     "marked-terminal": "7.3.1",
     "terminal-kit": "^3.1.2"
